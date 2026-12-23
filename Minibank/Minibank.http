@@ -1,0 +1,26 @@
+@host = http://localhost:5266
+
+POST {{host}}/api/Auth/register
+Content-Type: application/json
+
+{
+  "name": "Test",
+  "lastName": "User",
+  "username": "testuser",
+  "email": "test@example.com",
+  "password": "Test-12345",
+  "idNumber": "00000000000",
+  "phoneNumber": "555000000",
+  "dateOfBirth": "2000-01-01",
+  "city": "Tbilisi"
+}
+
+###
+
+POST {{host}}/api/Auth/login
+Content-Type: application/json
+
+{
+  "username": "testuser",
+  "password": "Test-12345"
+}
